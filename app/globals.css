@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme{--color-ivory:#f8f4ec;--color-champagne:#e6d5b8;--color-taupe:#8c7b6b;--color-espresso:#2b1d17;
+--font-serif:"Bodoni Moda",Georgia,serif;--font-sans:"Jost",system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--color-ivory);color:var(--color-espresso);font-family:var(--font-sans);overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-serif);font-weight:400}
+h2{font-size:clamp(2.5rem,6vw,5rem);line-height:1}
+.wrap{max-width:80rem;margin:auto;padding:6rem 1.5rem}
+.btn{display:inline-block;background:var(--color-espresso);color:var(--color-ivory);padding:.9rem 1.6rem;border:1px solid var(--color-espresso)}
+.btn:hover{background:transparent;color:inherit}
+.btn:disabled{opacity:.4}
+input,select,textarea{width:100%;background:transparent;border-bottom:1px solid var(--color-taupe);padding:.8rem 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
